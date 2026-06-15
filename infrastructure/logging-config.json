@@ -1,0 +1,7 @@
+{
+    "LoggingEnabled": 
+    {
+        "TargetBucket": "jordanlovesu-logs",
+        "TargetPrefix": "logs/"
+    }
+}
